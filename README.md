@@ -1,4 +1,4 @@
-## Hi there! I am Mykhailo or Vellih0r :^)  👋
+## Hi there! My name is Mykhailo or Vellih0r :^)  👋
 
 <!--
 **Vellih0r/Vellih0r** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
